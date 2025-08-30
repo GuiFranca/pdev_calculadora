@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="seja_bem_vindo_a_calculadora">Seja bem vindo a Calculadora</string>
+    <string name="entrar">Entrar</string>
+    <string name="calculadora">Calculadora</string>
+    <string name="somar_numeros">Somar Numeros</string>
+    <string name="subtrair_numeros">Subtrair Números</string>
+    <string name="multiplicar_numeros">Multiplicar Números</string>
+    <string name="dividir_numeros">Dividir Números</string>
+</resources>
