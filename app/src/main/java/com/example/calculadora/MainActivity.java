@@ -11,7 +11,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends AppCompatActivity implements View.OnClickListener {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -24,14 +24,30 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        Button btEntrar = findViewById(R.id.btEntrar);
-        btEntrar.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent telaHome = new Intent(MainActivity.this, HomeActivity.class);
-                startActivity(telaHome);
-                finish();
-            }
-        });
+        Button btEntrar = findViewById(R.id.btCalculadora);
+        btEntrar.setOnClickListener(this);
+
+        Button btViagem = findViewById(R.id.btViagem);
+        btViagem.setOnClickListener(this);
+
+//        btEntrar.setOnClickListener(new View.OnClickListener() {
+//            @Override
+//            public void onClick(View view) {
+//                Intent telaHome = new Intent(MainActivity.this, HomeActivity.class);
+//                startActivity(telaHome);
+//                finish();
+//            }
+//        });
+    }
+
+    @Override
+    public void onClick(View v) {
+        if (v.getId() == R.id.btCalculadora) {
+            Intent telaHome = new Intent(MainActivity.this, HomeActivity.class);
+            startActivity(telaHome);
+        } else if (v.getId() == R.id.btViagem) {
+            Intent telaViagem = new Intent(MainActivity.this, ViagemActivity.class);
+            startActivity(telaViagem);
+        }
     }
 }

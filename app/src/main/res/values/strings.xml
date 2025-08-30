@@ -7,4 +7,7 @@
     <string name="subtrair_numeros">Subtrair Números</string>
     <string name="multiplicar_numeros">Multiplicar Números</string>
     <string name="dividir_numeros">Dividir Números</string>
+    <string name="seja_bem_vindo_ao_app">Seja bem vindo ao APP</string>
+    <string name="tela_calculadora">Calculadora</string>
+    <string name="viagem">Viagem</string>
 </resources>

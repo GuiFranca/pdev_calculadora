@@ -24,15 +24,24 @@
             android:id="@+id/textView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/seja_bem_vindo_a_calculadora"
+            android:layout_marginBottom="20dp"
+            android:text="@string/seja_bem_vindo_ao_app"
             android:textAlignment="center"
             android:textSize="34sp" />
 
         <Button
-            android:id="@+id/btEntrar"
+            android:id="@+id/btCalculadora"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/entrar" />
+            android:layout_marginBottom="20dp"
+            android:text="@string/tela_calculadora" />
+
+        <Button
+            android:id="@+id/btViagem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="@string/viagem" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
